@@ -23,6 +23,8 @@ Working API QA automation suite for the public DummyJSON contract, focused on au
 
 ## Quick start
 
+The tests call the public DummyJSON demo over HTTPS. They require network access and can fail if the upstream service is unavailable or changes its contract. They are not an offline test suite.
+
 ```bash
 python -m venv .venv
 source .venv/bin/activate
