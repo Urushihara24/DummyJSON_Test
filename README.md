@@ -23,7 +23,7 @@ Working API QA automation suite for the public DummyJSON contract, focused on au
 
 ## Quick start
 
-The tests call the public DummyJSON demo over HTTPS. They require network access and can fail if the upstream service is unavailable or changes its contract. They are not an offline test suite.
+The tests call the public DummyJSON demo over HTTPS. They require network access and can fail if the upstream service is unavailable or changes its contract. Each request has a 10-second connect/read timeout. To exercise the same tests against a local stub, set `DUMMYJSON_BASE_URL` to its base URL (for example `http://127.0.0.1:8000`). A stub run verifies the test harness, not the live DummyJSON contract.
 
 ```bash
 python -m venv .venv
